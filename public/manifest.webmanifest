@@ -1,0 +1,25 @@
+{
+  "name": "Tama Pixel Studio",
+  "short_name": "Tama Pixel",
+  "description": "iPad 專用 Tamagotchi Meets / MyMeets 像素人物繪製與二進位解析工具",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#141620",
+  "theme_color": "#141620",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
